@@ -1,6 +1,7 @@
 + [Home](Home)
 + [Quick Start](Quick-Start)
 + [Usage](Usage)
++ [Configuration](Configuration)
 + [Tasks](Tasks)
   + [Mysql](Task%3A-Mysql)
   + [Subtask](Task%3A-Subtask)
