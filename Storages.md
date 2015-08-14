@@ -6,7 +6,7 @@ All the storages are declared in the [configuration file](Configuration).
 Each storage MUST have at least:
   
   + **A name**:
-The name of the storage must be unique and must be a valid bash token name `[a-zA-Z][a-ZA-Z0-9_-]*`
+The name of the storage must be unique and must be a valid bash token name `[a-zA-Z][a-ZA-Z0-9_]*`
   + **A type**:
 The type of the storage
 
