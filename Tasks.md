@@ -21,6 +21,7 @@ IB_TASK_name_STORAGE="myStorage"
 **Don't forget to add the task name in the IB_TASKS variable** [See Configuration](Configuration).  
 
 ## Built-in task types
+  + [Docker-mysql-dumper](Task%3A-Docker-mysql-dumper)
   + [Mysql](Task%3A-Mysql)
   + [Subtask](Task%3A-Subtask)
   + [Tarball](Task%3A-Tarball)
