@@ -6,7 +6,7 @@ All the tasks are declared in the [configuration file](Configuration).
 Each task MUST have at least:
   
   + **A name**:
-The name of the task must be unique and must be a valid bash token name `[a-zA-Z][a-ZA-Z0-9_-]*`
+The name of the task must be unique and must be a valid bash token name `[a-zA-Z][a-ZA-Z0-9_]*`
   + **A type**:
 The type of the task
   + **A storage**:
@@ -15,7 +15,7 @@ The name of the storage you want to store the result of this backup to (see [Sto
 ##### Minimalist task
 ```bash
 IB_TASK_name_TYPE="tarball"
-IB_TASK_name_STORAGE="my-storage"
+IB_TASK_name_STORAGE="myStorage"
 ```
 *Notice that the name of the task is used in the variable name.*  
 **Don't forget to add the task name in the IB_TASKS variable** [See Configuration](Configuration).  

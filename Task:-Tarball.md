@@ -13,5 +13,5 @@ The name of archive that will be generated. Be careful this basename can be alte
 IB_TASK_data_TYPE="tarball"
 IB_TASK_data_FOLDERS="/home /etc '/root/My File.txt'"
 IB_TASK_data_FILE_BASENAME="data"
-IB_TASK_data_STORAGE="my-storage"
+IB_TASK_data_STORAGE="myStorage"
 ```

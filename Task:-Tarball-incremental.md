@@ -22,5 +22,5 @@ IB_TASK_data_FILE_BASENAME="data"
 IB_TASK_data_LIST_FILE="/root/data-backup.list"
 IB_TASK_data_MASTER_FREQUENCY="weekly"
 IB_TASK_data_MASTER_FREQUENCY="3"
-IB_TASK_data_STORAGE="my-storage"
+IB_TASK_data_STORAGE="myStorage"
 ```

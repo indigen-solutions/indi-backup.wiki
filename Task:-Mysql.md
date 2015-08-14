@@ -11,9 +11,9 @@ The admin mysql user
   + **PASSWORD**: *(optional)* (default: "")  
 The mysql password 
   + **DUMP_OPTS**: *(optional)* (default: "--opts")  
-A list of options that will be passed to the mysqldump. 
+A list of options that will be passed to the mysqldump.  
   + **DATABASE**: *(optional)* (default: "\_\_ALL\_\_")  
-A list of database names separated by space that will be dump. If the value is \_\_ALL\_\_ the task will list database present on the server using a `SHOW DATABASE` a dump them all. 
+A list of database names separated by space that will be dump. If the value is \_\_ALL\_\_ the task will list database present on the server using a `SHOW DATABASE` a dump them all.
 
 #### Exemple:
 ```bash
@@ -22,5 +22,5 @@ IB_TASK_mysql_USER="root"
 IB_TASK_mysql_PASSWORD="password"
 IB_TASK_mysql_DUMP_OPTS="--opt"
 IB_TASK_mysql_DATABASES="my-database"
-IB_TASK_mysql_STORAGE="my-storage"
+IB_TASK_mysql_STORAGE="myStorage"
 ```
