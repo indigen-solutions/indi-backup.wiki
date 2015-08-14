@@ -11,7 +11,7 @@ IB_STORAGES="" # List all available storages name separated by space
 ### Web-Server backup exemple
 ```bash
 IB_TASKS="all web mysql"
-IB_STORAGE="sshBackup"
+IB_STORAGES="sshBackup"
 
 # Declare the web task
 IB_TASK_web_TYPE="tarball-incremental"
