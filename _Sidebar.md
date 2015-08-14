@@ -3,6 +3,7 @@
 + [Usage](Usage)
 + [Configuration](Configuration)
 + [Tasks](Tasks)
+  + [Docker-mysql-dumper](Task%3A-Docker-mysql-dumper)
   + [Mysql](Task%3A-Mysql)
   + [Subtask](Task%3A-Subtask)
   + [Tarball](Task%3A-Tarball)
