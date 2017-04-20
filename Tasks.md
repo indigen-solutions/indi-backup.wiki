@@ -20,6 +20,19 @@ IB_TASK_name_STORAGE="myStorage"
 *Notice that the name of the task is used in the variable name.*  
 **Don't forget to add the task name in the IB_TASKS variable** [See Configuration](Configuration).  
 
+## How to prune older backups
+For each tasks you can specify a retention policy in a valid `date(2)` format.
+```bash
+IB_TASK_name_RETENTION="15days"
+```
+*Exemple of valid retention:*
+  - `15days` (default)
+  - `1month`
+  - `1hour`
+  - `3year`
+
+Older backup will be prune AFTER a successfull backup is done.
+
 ## Built-in task types
   + [Docker-mysql-dumper](Task%3A-Docker-mysql-dumper)
   + [Mysql](Task%3A-Mysql)
